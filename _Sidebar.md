@@ -1,4 +1,4 @@
-## Tutorial Dasar
+## Memulai
 
 * Membuat Bot
 * Konfigurasi Bot
@@ -7,7 +7,7 @@
 * Seting Framework
 * Testing Bot
 
-## Tutorial Framework
+## Tutorial
 
 * Instal
 * Setup
